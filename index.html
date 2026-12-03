@@ -5,48 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hub de Estudos</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 
-<header>
+<header class="topo">
     <h1>📚 Hub de Estudos</h1>
-    <p>Seus estudos organizados em um só lugar!</p>
+    <p>Organize seus estudos em um só lugar!</p>
 </header>
 
 <main class="container">
 
     <section class="boas-vindas">
         <h2>Olá, estudante! 👋</h2>
-        <p>Organize seus materiais e aproveite melhor seu tempo.</p>
+        <p>Seja bem-vindo ao seu espaço de organização.</p>
     </section>
 
     <section class="cards">
         <div class="card">
-            <h3>📖 Matérias</h3>
+            <span>📖</span>
+            <h3>Matérias</h3>
             <p id="totalMaterias">0</p>
         </div>
 
         <div class="card">
-            <h3>📁 Materiais</h3>
+            <span>📁</span>
+            <h3>Materiais</h3>
             <p id="totalMateriais">0</p>
         </div>
 
         <div class="card">
-            <h3>✅ Tarefas concluídas</h3>
+            <span>✅</span>
+            <h3>Tarefas concluídas</h3>
             <p id="totalFeitas">0</p>
         </div>
     </section>
 
     <section class="secao">
-        <h2>📚 Adicionar matéria</h2>
-        <input id="materia" placeholder="Ex: Matemática">
+        <h2>📚 Minhas matérias</h2>
+        <input id="materia" placeholder="Digite uma matéria">
         <button onclick="adicionarMateria()">Adicionar matéria</button>
         <div id="listaMaterias"></div>
     </section>
 
     <section class="secao">
-        <h2>📂 Materiais de estudo</h2>
+        <h2>📂 Meus materiais</h2>
 
         <input id="nomeMaterial" placeholder="Nome do material">
 
@@ -57,7 +61,7 @@
             <option value="Link">Link</option>
         </select>
 
-        <input id="linkMaterial" type="url" placeholder="Cole o link">
+        <input id="linkMaterial" type="url" placeholder="Link do material (opcional)">
 
         <select id="materiaMaterial">
             <option value="">Selecione uma matéria</option>
@@ -69,7 +73,9 @@
 
     <section class="secao">
         <h2>📝 Minhas tarefas</h2>
-        <input id="nomeTarefa" placeholder="Ex: Estudar genética">
+
+        <input id="nomeTarefa" placeholder="Digite uma tarefa">
+
         <button onclick="adicionarTarefa()">Adicionar tarefa</button>
         <div id="listaTarefas"></div>
     </section>
@@ -77,9 +83,11 @@
 </main>
 
 <footer>
-    Hub de Estudos © 2026
+    <p>Hub de Estudos © 2026</p>
+    <p>Estude melhor, organize seu futuro! 💜</p>
 </footer>
 
-<script src="script.js"></script>
+<script src="./script.js"></script>
+
 </body>
 </html>
